@@ -42,7 +42,7 @@ IPTV Player is a desktop application for watching **your own IPTV service** on a
 
 It supports the common IPTV formats, **Xtream Codes**, **M3U / M3U8** and **HDHomeRun**, so it works with most providers as well as self-hosted tools such as Dispatcharr and Threadfin.
 
-It is built for reliability: it uses only **one connection at a time**, so it suits single-connection subscriptions. It reconnects dropped streams by itself, and when something does go wrong it tells you **why** in plain language instead of showing a black screen.
+It is built for reliability: live TV uses only **one connection at a time**, so it suits single-connection subscriptions, and **Multistream** opens more only where your playlist allows it. It reconnects dropped streams by itself, and when something does go wrong it tells you **why** in plain language instead of showing a black screen.
 
 ---
 
@@ -61,6 +61,13 @@ It is built for reliability: it uses only **one connection at a time**, so it su
 - Opens on the **last channel you watched** (optional).
 
 ![Full-screen live TV](screenshots/fullscreen-live.jpg)
+
+### Multistream (several channels at once)
+- The **Multi** tab plays live channels side by side in **tiles**: pick a playlist, find a channel, click it to watch it in the selected tile or press **+** to add a new tile.
+- **Each tile can use any of your playlists.** Set how many streams each playlist may use at once (most IPTV lines allow 1), so two accounts give you two tiles. When a line is full, the app tells you instead of failing.
+- **One big main tile** with the others beside it (drag the gap to resize, double-click a tile to make it the main one), or an **equal grid**.
+- **Sound follows the tile you click**; every tile has its own volume and mute, or turn that off to hear several at once.
+- On other pages the main tile becomes the **mini-player** and the sound keeps playing.
 
 ### Movies & Series
 - Poster library with **categories, search and sorting** (recently added, A–Z, top rated).
@@ -191,7 +198,8 @@ These are the defaults. Any of them can be changed in **Settings → Player cont
 | **Space** / media Play-Pause | Play / pause |
 | **M** / Mute key | Mute |
 | **+** / **−** · mouse wheel | Volume up / down |
-| **↑ / ↓** or **Page Up / Page Down** | Previous / next channel (full screen) |
+| **↑ / ↓** or **Page Up / Page Down** | Previous / next channel (full screen, or the selected Multistream tile) |
+| **Delete** | Close the selected Multistream tile |
 | **Enter** | Channel list (live TV) / play–pause (movies) |
 | **← / →** | Back 10 s / forward 30 s (movies and episodes) |
 | **S** | Add or remove the playing channel from Favourites |
