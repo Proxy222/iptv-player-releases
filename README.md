@@ -55,7 +55,8 @@ It is built for reliability: live TV uses only **one connection at a time**, so 
 - **Favourites** in one click: every channel has a star in the guide and in search results.
 - **TV guide (EPG)** loaded automatically from your playlist or provider, cached on your PC, and able to handle very large guides. Scroll earlier or later in time.
 - **Resizable preview**: drag the edge of the preview to make it bigger or smaller.
-- **Mini-player**: live TV keeps playing in a small window while you browse movies, series or settings. Drag it anywhere, resize it from any edge or corner, and click it to return to the TV page.
+- **Mini-player**: live TV keeps playing in a small window while you browse movies, series or settings. Drag it anywhere, resize it from any edge or corner, and click it to return to the TV page. Prefer no picture? Choose **audio only**, **lower the volume** or **mute** instead in Settings.
+- **Theater mode** (**T**): live TV fills the app's window without the guide and menus, keeping the window's size and place. **F** goes full screen from there.
 - **Full-screen mode** with an on-screen display: channel logo, current programme with a progress bar, what's on next, a clock and a volume bar.
 - **Fast channel changing**: channel up/down with the arrow keys, a channel list in full screen (**Enter**), or type a channel number to jump straight to it.
 - Opens on the **last channel you watched** (optional).
@@ -68,6 +69,11 @@ It is built for reliability: live TV uses only **one connection at a time**, so 
 - **One big main tile** with the others beside it (drag the gap to resize, double-click a tile to make it the main one), or an **equal grid**.
 - **Sound follows the tile you click**; every tile has its own volume and mute, or turn that off to hear several at once.
 - On other pages the main tile becomes the **mini-player** and the sound keeps playing.
+- Opening **Multi** while you watch live TV moves that channel into the first tile; starting a channel or a movie while tiles play asks first.
+
+![Multistream: a main tile and three others](screenshots/multistream.jpg)
+
+![Multistream: grid](screenshots/multistream-grid.jpg)
 
 ### Movies & Series
 - Poster library with **categories, search and sorting** (recently added, A–Z, top rated).
@@ -78,7 +84,7 @@ It is built for reliability: live TV uses only **one connection at a time**, so 
 
 ![Movie player](screenshots/player-vod.jpg)
 
-![Series details](screenshots/show-details.png)
+![Series details](screenshots/show-details.jpg)
 
 ### Playlists
 - Save **as many playlists as you like** and switch between them.
@@ -94,7 +100,7 @@ It is built for reliability: live TV uses only **one connection at a time**, so 
 ### Clear error messages
 When a stream can't be played, the app works out the cause and suggests what to do:
 
-![Stream error example](screenshots/stream-error.png)
+![Stream error example](screenshots/stream-error.jpg)
 
 | Category | Examples |
 |---|---|
@@ -107,7 +113,7 @@ When a stream can't be played, the app works out the cause and suggests what to 
 Every error includes a code, a **Retry** button, **Next channel** for live TV, and **Technical details**. Your login details are hidden in the technical details, so they are safe to share when asking for help.
 
 ### Settings
-Buffer size, stream timeout, automatic reconnection, hardware decoding, start with the last channel, automatic next episode, **customisable keyboard controls**, and tools to reload or clear the TV guide.
+Buffer size, stream timeout, automatic reconnection, hardware decoding, start with the last channel, what live TV does on other pages (mini-player, audio only, lower volume or mute), automatic next episode, **customisable keyboard controls**, and tools to reload or clear the TV guide. Each playlist also has its own **streams at once** limit for Multistream.
 
 ---
 
@@ -182,6 +188,7 @@ This removes the app and its shortcuts. Your playlists and settings are delibera
 
 - **Everything stays on your PC.** Playlists, favourites, watch progress and settings are stored only in your Windows user profile (`%AppData%\IptvPlayer`).
 - **Passwords are encrypted** for your Windows account, so they can only be read by you on that PC.
+- **Automatic backups** of your settings (once a day and at every update). If the app ever starts without your playlists while a backup has them, it offers to put them back.
 - The app connects only to **your own provider** (and to this repository to check for updates). It has no accounts, no tracking and no advertising.
 - Logs never contain your login details or playlist links.
 
@@ -194,10 +201,11 @@ These are the defaults. Any of them can be changed in **Settings → Player cont
 | Key | Action |
 |---|---|
 | **F** / **F11** · double-click the video | Full screen on / off |
+| **T** | Theater mode on / off (live TV) |
 | **Esc** / **Backspace** | Back: leave full screen, close the channel list or a details page |
 | **Space** / media Play-Pause | Play / pause |
-| **M** / Mute key | Mute |
-| **+** / **−** · mouse wheel | Volume up / down |
+| **M** / Mute key | Mute (in Multistream: the selected tile) |
+| **+** / **−** · mouse wheel | Volume up / down (in Multistream: the selected tile) |
 | **↑ / ↓** or **Page Up / Page Down** | Previous / next channel (full screen, or the selected Multistream tile) |
 | **Delete** | Close the selected Multistream tile |
 | **Enter** | Channel list (live TV) / play–pause (movies) |
