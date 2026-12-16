@@ -66,14 +66,17 @@ It is built for reliability: live TV uses only **one connection at a time**, so 
 ### Multistream (several channels at once)
 - The **Multi** tab plays live channels side by side in **tiles**: pick a playlist, find a channel, click it to watch it in the selected tile or press **+** to add a new tile.
 - **Each tile can use any of your playlists.** Set how many streams each playlist may use at once (most IPTV lines allow 1), so two accounts give you two tiles. When a line is full, the app tells you instead of failing.
-- **One big main tile** with the others beside it (drag the gap to resize, double-click a tile to make it the main one), or an **equal grid**.
+- **One big main tile** with the others beside it (drag the gap to resize; a tile's pin button makes it the main one), or an **equal grid**.
 - **Sound follows the tile you click**; every tile has its own volume and mute, or turn that off to hear several at once.
 - On other pages the main tile becomes the **mini-player** and the sound keeps playing.
-- Opening **Multi** while you watch live TV moves that channel into the first tile; starting a channel or a movie while tiles play asks first.
+- **Fullscreen tiles:** **F** or the **Fullscreen** button shows only the tiles over the whole screen. **Double-click a tile** (or its ⤢ button) to watch just that one fullscreen; the others keep playing quietly in the background. **Esc** steps back: one tile → all tiles → normal.
+- Opening **Multi** while you watch live TV moves that channel into the first tile. Pressing **TV** while tiles play goes back to the normal TV page with the tile you're listening to; the other tiles close. Starting a channel or a movie while tiles play asks first.
 
 ![Multistream: a main tile and three others](screenshots/multistream.jpg)
 
 ![Multistream: grid](screenshots/multistream-grid.jpg)
+
+![Multistream: tiles only, fullscreen](screenshots/multistream-fullscreen.jpg)
 
 ### Movies & Series
 - Poster library with **categories, search and sorting** (recently added, A–Z, top rated).
@@ -208,6 +211,8 @@ These are the defaults. Any of them can be changed in **Settings → Player cont
 | **+** / **−** · mouse wheel | Volume up / down (in Multistream: the selected tile) |
 | **↑ / ↓** or **Page Up / Page Down** | Previous / next channel (full screen, or the selected Multistream tile) |
 | **Delete** | Close the selected Multistream tile |
+| **F** / **F11** · **Esc** (Multistream) | Tiles only, full screen · one step back |
+| Double-click a tile (Multistream) | That tile alone, full screen (again, or Esc, to go back) |
 | **Enter** | Channel list (live TV) / play–pause (movies) |
 | **← / →** | Back 10 s / forward 30 s (movies and episodes) |
 | **S** | Add or remove the playing channel from Favourites |
