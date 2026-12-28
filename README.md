@@ -1,10 +1,10 @@
-<p align="center"><img src="logo.png" alt="IPTV Player logo" width="112"></p>
+<p align="center"><img src="logo.png" alt="Proxy TV logo" width="112"></p>
 
-<h1 align="center">IPTV Player</h1>
+<h1 align="center">Proxy TV</h1>
 
 <p align="center">
 <b>Your IPTV, on your PC, with a proper TV guide.</b><br>
-Live TV, movies and series from your own playlist, in one fast, dark, easy-to-use app. Free, with no ads and no tracking.
+Live TV, movies and series from your own playlist, in one fast, easy-to-use app. Free, with no ads and no tracking.
 </p>
 
 <p align="center"><a href="https://github.com/Proxy222/iptv-player-releases/releases/latest/download/IptvPlayerApp-win-Setup.exe"><img src="download.svg" alt="Download for Windows" height="52"></a></p>
@@ -20,6 +20,9 @@ Live TV, movies and series from your own playlist, in one fast, dark, easy-to-us
 
 ![TV guide with live preview](screenshots/tv-guide.jpg)
 
+> [!NOTE]
+> **Proxy TV used to be called IPTV Player.** It is the same app: updating keeps your playlists, favourites and settings.
+
 > [!IMPORTANT]
 > **The app comes without any channels.** It is only a player: you add your own playlist from an IPTV provider you subscribe to, or from a free and legal source. See the [Disclaimer](#disclaimer).
 
@@ -33,6 +36,7 @@ Live TV, movies and series from your own playlist, in one fast, dark, easy-to-us
 | 🔁 **Keeps playing** | Channels, movies and episodes reconnect by themselves after a dropout, and live TV waits out a lost network. |
 | ⚡ **Light and quick** | A quick guide, low memory use, and no long freezes on PCs without a graphics card. |
 | 💬 **Plain-language errors** | When something won't play, the app says why and what to try. |
+| 🎨 **Nine colour themes** | Dark, black, light, neon, sporty and gradients, plus any highlight colour you like. |
 | 🔒 **Private** | Everything stays on your PC and passwords are encrypted. |
 | ⬆️ **Updates itself** | One click when a new version is out. Your playlists and favourites are kept. |
 
@@ -46,7 +50,7 @@ Live TV, movies and series from your own playlist, in one fast, dark, easy-to-us
 
 1. **Download the installer:** [IptvPlayerApp-win-Setup.exe](https://github.com/Proxy222/iptv-player-releases/releases/latest/download/IptvPlayerApp-win-Setup.exe)
    (or open the [latest release](https://github.com/Proxy222/iptv-player-releases/releases/latest) and download it from the **Assets** list).
-2. **Run the installer.** IPTV Player installs in a few seconds, creates Start menu and desktop shortcuts, and opens automatically. It installs for your Windows user only, so no administrator password is needed.
+2. **Run the installer.** Proxy TV installs in a few seconds, creates Start menu and desktop shortcuts, and opens automatically. It installs for your Windows user only, so no administrator password is needed.
 3. **If Windows shows "Windows protected your PC"**, click **More info**, then **Run anyway**. This message appears because the app is not code-signed with a paid certificate; it does not mean anything is wrong with the file.
 4. The app opens on the **Playlists** page so you can add your playlist (see below).
 
@@ -147,6 +151,14 @@ Then click **Test connection**, then **Save & load**. Go to the **TV** page, pic
 Every error has a code, a **Retry** button, **Next channel** for live TV, and **Technical details**. Your login is hidden in the details, so they are safe to share when asking for help.
 </details>
 
+### 🎨 Themes
+
+![The nine themes](screenshots/themes.jpg)
+
+- **Nine themes:** Midnight (the look it always had), True black, Grape, Neon, Stadium, Daylight, and three with gradients: Nebula, Sunset and Aurora.
+- **Highlight colour:** keep the theme's own, or choose any colour.
+- Changes at once, in **Settings → Appearance**.
+
 ### ⚙️ Settings
 
 Change any keyboard shortcut, buffer size, connection timeout, automatic reconnection, hardware decoding, what live TV does on other pages, automatic next episode, and reload or clear the TV guide. Your settings are **backed up automatically**.
@@ -179,12 +191,13 @@ These are the defaults. Any of them can be changed in **Settings → Player cont
 
 ## Updates
 
-IPTV Player keeps itself up to date:
+Proxy TV keeps itself up to date:
 
 - When a new version is available, an **Update available** notice appears in the top-right corner when the app starts, and a dot appears on **Settings**.
 - Click **Update**. Only the changed files are downloaded, and the app restarts on the new version within a few seconds.
 - You can check for updates at any time in **Settings → Updates**, where the release notes are shown too.
 - Your playlists, favourites, watch progress and settings are always kept.
+- Updating from IPTV Player renames the shortcuts too. If you pinned the app to the taskbar, that pin can keep the old name; unpin it and pin it again.
 
 ---
 
@@ -234,7 +247,7 @@ Open **Technical details** on the error card and click **Copy**. Your login deta
 <summary><b>How do I uninstall it?</b></summary>
 
 1. Open **Windows Settings → Apps → Installed apps** (on Windows 10: **Settings → Apps → Apps & features**).
-2. Find **IPTV Player**, click **⋯** (or select it) and choose **Uninstall**.
+2. Find **Proxy TV** (called IPTV Player before version 1.3), click **⋯** (or select it) and choose **Uninstall**.
 
 This removes the app and its shortcuts. Your playlists and settings are deliberately **kept** in case you reinstall. To remove them as well, delete these two folders after uninstalling:
 
@@ -253,14 +266,13 @@ This removes the app and its shortcuts. Your playlists and settings are delibera
 These are **not in the app yet**:
 
 - A pop-out picture-in-picture window that stays on top
-- Colour themes
-- A phone version. The **[Android TV version](https://github.com/Proxy222/iptv-player-android-releases)** is available as an early test, with a TV guide, search, movies and shows.
+- A phone version. The **[Android TV version](https://github.com/Proxy222/iptv-player-android-releases)** is available as an early test, with a TV guide, Multistream, search, movies and shows.
 
 ---
 
 ## Disclaimer
 
-**IPTV Player is a media player only.** It does not provide, host, sell, link to or distribute any channels, streams, playlists, subscriptions or other content, and none are included with the app.
+**Proxy TV is a media player only.** It does not provide, host, sell, link to or distribute any channels, streams, playlists, subscriptions or other content, and none are included with the app.
 
 - All content you watch comes from **playlists that you add yourself**. You are solely responsible for the sources you use and for making sure you have the legal right to access and watch that content in your country.
 - The developer has no connection with any IPTV provider and does not endorse any provider or service.
@@ -269,6 +281,6 @@ These are **not in the app yet**:
 
 ---
 
-<sub>This repository contains only the installer and update packages for IPTV Player. Release notes for every version are on the <a href="https://github.com/Proxy222/iptv-player-releases/releases">Releases</a> page.</sub>
+<sub>This repository contains only the installer and update packages for Proxy TV. Release notes for every version are on the <a href="https://github.com/Proxy222/iptv-player-releases/releases">Releases</a> page.</sub>
 
 <sub>The pictures use a test playlist. Film images: Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, <a href="https://studio.blender.org/films/">studio.blender.org</a>, CC BY 3.0.</sub>
