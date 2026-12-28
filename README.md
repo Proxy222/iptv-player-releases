@@ -30,7 +30,8 @@ Live TV, movies and series from your own playlist, in one fast, dark, easy-to-us
 | 📺 **Live TV with a full guide** | See what's on now and next, search every channel and programme, and keep your favourites one click away. |
 | 🔲 **Multistream** | Watch several channels at once, side by side, even from different playlists. |
 | 🎬 **Movies and series** | Posters, details, resume where you left off, and automatic next episode. |
-| 🔁 **Keeps playing** | Reconnects dropped channels by itself and waits out a lost network connection. |
+| 🔁 **Keeps playing** | Channels, movies and episodes reconnect by themselves after a dropout, and live TV waits out a lost network. |
+| ⚡ **Light and quick** | A quick guide, low memory use, and no long freezes on PCs without a graphics card. |
 | 💬 **Plain-language errors** | When something won't play, the app says why and what to try. |
 | 🔒 **Private** | Everything stays on your PC and passwords are encrypted. |
 | ⬆️ **Updates itself** | One click when a new version is out. Your playlists and favourites are kept. |
@@ -77,7 +78,7 @@ Then click **Test connection**, then **Save & load**. Go to the **TV** page, pic
 
 ![Full-screen live TV](screenshots/fullscreen-live.jpg)
 
-- **TV guide** with a time ruler and a "now" line, programme details, and a live preview you can resize. It loads by itself from your playlist or provider and copes with very large guides.
+- **TV guide** with a time ruler and a "now" line, programme details, and a live preview you can resize. It loads by itself from your playlist or provider, copes with very large guides, and refreshes every few hours while the app is open.
 - **Search** channels, programmes (what's on now first) and groups from one box.
 - **Favourites**: a star beside every channel.
 - **Channel groups** you can reorder by dragging, or hide.
@@ -112,7 +113,7 @@ Then click **Test connection**, then **Save & load**. Go to the **TV** page, pic
 - Poster library with **categories, search and sorting** (recently added, A–Z, top rated).
 - **Details pages** with rating, year, genre, plot, director and cast, when your provider supplies them.
 - **Series** by season, with **automatic next episode**.
-- **Resume where you left off** and a **Continue watching** list.
+- **Resume where you left off** and a **Continue watching** list. A show offers the next episode when you finished one.
 - **Audio track and subtitle selection**, a seek bar, and skip back 10 s / forward 30 s.
 
 ### 📋 Playlists
@@ -125,6 +126,7 @@ Then click **Test connection**, then **Save & load**. Go to the **TV** page, pic
 
 - **One connection at a time** for live TV and movies, even when you flick quickly through channels, so single-connection subscriptions work. Multistream opens more only where your playlist allows it.
 - **Automatic reconnection** when a channel drops, and **frozen pictures** are noticed and recovered.
+- **Movies and episodes too**: after a dropout they carry on from where you were.
 - **Network gone?** If your PC loses its network, the channel waits and carries on by itself when it's back.
 
 ### 💬 Clear error messages
@@ -250,10 +252,9 @@ This removes the app and its shortcuts. Your playlists and settings are delibera
 
 These are **not in the app yet**:
 
-- Faster start-up
 - A pop-out picture-in-picture window that stays on top
 - Colour themes
-- A phone version. The **[Android TV version](https://github.com/Proxy222/iptv-player-android-releases)** is available as an early test.
+- A phone version. The **[Android TV version](https://github.com/Proxy222/iptv-player-android-releases)** is available as an early test, with a TV guide, search, movies and shows.
 
 ---
 
