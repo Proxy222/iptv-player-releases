@@ -23,6 +23,9 @@ Live TV, movies and series from your own playlist, in one fast, easy-to-use app.
 > [!NOTE]
 > **Proxy TV used to be called IPTV Player.** It is the same app: updating keeps your playlists, favourites and settings.
 
+> [!TIP]
+> **New in 1.4.0:** a new look with the menu along the top, a Home page, the cast of movies and shows with a page for every actor, more kinds of playlists, and the newest video player inside. The [release notes](https://github.com/Proxy222/iptv-player-releases/releases/latest) have the whole list.
+
 > [!IMPORTANT]
 > **The app comes without any channels.** It is only a player: you add your own playlist from an IPTV provider you subscribe to, or from a free and legal source. See the [Disclaimer](#disclaimer).
 
@@ -30,9 +33,10 @@ Live TV, movies and series from your own playlist, in one fast, easy-to-use app.
 
 | | |
 |---|---|
+| 🏠 **Home** | Carry on with what you were watching, and open your favourite channels, movies and shows with one click. |
 | 📺 **Live TV with a full guide** | See what's on now and next, search every channel and programme, and keep your favourites one click away. |
 | 🔲 **Multistream** | Watch several channels at once, side by side, even from different playlists. |
-| 🎬 **Movies and series** | Posters, details, resume where you left off, and automatic next episode. |
+| 🎬 **Movies and series** | Posters, details, the cast with a page for every actor, resume where you left off, and automatic next episode. |
 | 🔁 **Keeps playing** | Channels, movies and episodes reconnect by themselves after a dropout, and live TV waits out a lost network. |
 | ⚡ **Light and quick** | A quick guide, low memory use, and no long freezes on PCs without a graphics card. |
 | 💬 **Plain-language errors** | When something won't play, the app says why and what to try. |
@@ -40,7 +44,7 @@ Live TV, movies and series from your own playlist, in one fast, easy-to-use app.
 | 🔒 **Private** | Everything stays on your PC and passwords are encrypted. |
 | ⬆️ **Updates itself** | One click when a new version is out. Your playlists and favourites are kept. |
 
-**Works with** Xtream Codes logins, M3U / M3U8 links and files, and HDHomeRun tuners, as well as self-hosted tools such as Dispatcharr and Threadfin.
+**Works with** Xtream Codes logins, M3U / M3U8 links and files, Stalker portals (new), and HDHomeRun tuners, as well as self-hosted tools such as Dispatcharr and Threadfin.
 
 **On this page:** [Install](#installation) · [Add your playlist](#adding-your-playlist) · [Everything it can do](#everything-it-can-do) · [Keyboard shortcuts](#keyboard-shortcuts) · [Updates](#updates) · [Privacy](#your-data-and-privacy) · [Troubleshooting](#troubleshooting) · [What's planned](#whats-planned)
 
@@ -68,8 +72,9 @@ On the **Playlists** page, click **Add playlist** and choose the type your provi
 | **M3U URL** | Your playlist link. |
 | **M3U file** | Browse to a `.m3u` or `.m3u8` file on your PC. |
 | **HDHomeRun** | The device address (for example `http://192.168.1.50`) entered as an M3U URL. Also works with emulators such as Dispatcharr and Threadfin. |
+| **Stalker portal** (new) | The portal address (often ending in `/c/`) and the MAC address that your provider registered for you. We could only try this on a made-up portal, so please say how it goes with yours. |
 
-Then click **Test connection**, then **Save & load**. Go to the **TV** page, pick a group and click a channel to start watching.
+Then click **Test connection**, then **Save & load**. Go to the **Live TV** page, pick a group and click a channel to start watching.
 
 **Just want to try the app?** Add this free, legal M3U link from the [iptv-org](https://github.com/iptv-org/iptv) project:
 `https://iptv-org.github.io/iptv/index.m3u`
@@ -78,11 +83,18 @@ Then click **Test connection**, then **Save & load**. Go to the **TV** page, pic
 
 ## Everything it can do
 
+### 🏠 Home
+
+- **Continue watching** shows movies and episodes you left halfway. After an episode, its show stays there with the next one ready.
+- **Your channels**, **favourite movies and shows**, and **what is new**.
+- The app opens here, or on Live TV if you choose that in Settings.
+
 ### 📺 Live TV
 
 ![Full-screen live TV](screenshots/fullscreen-live.jpg)
 
-- **TV guide** with a time ruler and a "now" line, programme details, and a live preview you can resize. It loads by itself from your playlist or provider, copes with very large guides, and refreshes every few hours while the app is open.
+- **The picture fills the window**, with the channel list, the groups and the programme over it. Type to find a channel.
+- **TV guide** on a page of its own, with a time ruler and a "now" line, programme details, and a live preview you can resize. It loads by itself from your playlist or provider, copes with very large guides, and refreshes every few hours while the app is open.
 - **Search** channels, programmes (what's on now first) and groups from one box.
 - **Favourites**: a star beside every channel.
 - **Channel groups** you can reorder by dragging, or hide.
@@ -90,7 +102,7 @@ Then click **Test connection**, then **Save & load**. Go to the **TV** page, pic
 - **Fast channel changing**: arrow keys, a channel list over the picture (**Enter**), or type the channel number.
 - **Theater mode** (**T**): the picture fills the app's window without going full screen.
 - **Mini-player**: live TV keeps playing in a small window while you browse. Move and resize it, or choose audio only, lower volume or mute instead.
-- Opens on the **last channel you watched** (optional).
+- Starts the **last channel you watched** (optional).
 
 ### 🔲 Multistream
 
@@ -101,7 +113,7 @@ Then click **Test connection**, then **Save & load**. Go to the **TV** page, pic
 - **Sound follows the tile you click.** Every tile has its own volume and mute, or hear several at once.
 - **Full screen** for all tiles (**F**) or just one (double-click it). **Esc** goes back a step.
 - **Respects your subscription**: set how many streams each playlist allows. When a playlist is full, the app tells you instead of failing.
-- On other pages the main tile becomes the mini-player. Pressing **TV** goes back to one channel, the one you're listening to.
+- On other pages the main tile becomes the mini-player. Pressing **Live TV** goes back to one channel, the one you're listening to.
 
 <table>
 <tr>
@@ -115,13 +127,15 @@ Then click **Test connection**, then **Save & load**. Go to the **TV** page, pic
 ![Movie player](screenshots/player-vod.jpg)
 
 - Poster library with **categories, search and sorting** (recently added, A–Z, top rated).
-- **Details pages** with rating, year, genre, plot, director and cast, when your provider supplies them.
+- **Details pages** with rating, year, genre, plot, director and cast, when your provider supplies them, and **more like this**.
+- **Cast photos and actor pages**: click someone to read about them, and to see what else your playlist has with them. This needs a free key of your own from The Movie Database; **Settings → Movies & shows** says where to get it.
 - **Series** by season, with **automatic next episode**.
 - **Resume where you left off** and a **Continue watching** list. A show offers the next episode when you finished one.
 - **Audio track and subtitle selection**, a seek bar, and skip back 10 s / forward 30 s.
 
 ### 📋 Playlists
 
+- **Many kinds:** Xtream Codes, M3U links and files (also packed ones, with several guides, or with a user agent or referrer for each channel), HDHomeRun and Stalker portals.
 - Save **as many playlists as you like** and switch between them.
 - **Test the connection** before saving. For Xtream Codes accounts you also see the status, expiry date and connections in use, with a warning before the subscription runs out.
 - Optional **TV guide link** and **User-Agent** for each playlist.
@@ -204,9 +218,9 @@ Proxy TV keeps itself up to date:
 ## Your data and privacy
 
 - **Everything stays on your PC.** Playlists, favourites, watch progress and settings are stored only in your Windows user profile (`%AppData%\IptvPlayer`).
-- **Passwords are encrypted** for your Windows account, so they can only be read by you on that PC.
+- **Passwords, playlist links and keys are encrypted** for your Windows account, so they can only be read by you on that PC.
 - **Automatic backups** of your settings (once a day and at every update). If the app ever starts without your playlists while a backup has them, it offers to put them back.
-- The app connects only to **your own provider** (and to this repository to check for updates). It has no accounts, no tracking and no advertising.
+- The app connects only to **your own provider** (and to this repository to check for updates). With your own TMDB key, it also asks The Movie Database about the movie or show you open. It has no accounts, no tracking and no advertising.
 - Logs never contain your login details or playlist links.
 
 ---
@@ -267,6 +281,12 @@ These are **not in the app yet**:
 
 - A pop-out picture-in-picture window that stays on top
 - A phone version. The **[Android TV version](https://github.com/Proxy222/iptv-player-android-releases)** is available as an early test, with a TV guide, Multistream, search, movies and shows.
+
+---
+
+## Credits
+
+Cast photos and actor pages come from [The Movie Database](https://www.themoviedb.org). This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ---
 
