@@ -24,7 +24,7 @@ Live TV, movies and series from your own playlist, in one fast, easy-to-use app.
 > **Proxy TV used to be called IPTV Player.** It is the same app: updating keeps your playlists, favourites and settings.
 
 > [!TIP]
-> **New in 1.4.0:** a new look with the menu along the top, a Home page, the cast of movies and shows with a page for every actor, more kinds of playlists, and the newest video player inside. The [release notes](https://github.com/Proxy222/iptv-player-releases/releases/latest) have the whole list.
+> **New in 1.5.0:** a Sports page with live scores, a calendar and the channel for each game, and pausing live TV for up to 30 minutes. The [release notes](https://github.com/Proxy222/iptv-player-releases/releases/latest) have the whole list.
 
 > [!IMPORTANT]
 > **The app comes without any channels.** It is only a player: you add your own playlist from an IPTV provider you subscribe to, or from a free and legal source. See the [Disclaimer](#disclaimer).
@@ -35,6 +35,8 @@ Live TV, movies and series from your own playlist, in one fast, easy-to-use app.
 |---|---|
 | 🏠 **Home** | Carry on with what you were watching, and open your favourite channels, movies and shows with one click. |
 | 📺 **Live TV with a full guide** | See what's on now and next, search every channel and programme, and keep your favourites one click away. |
+| 🏒 **Sports** | Live scores, results and a calendar for the teams you follow, and which of your channels has each game. |
+| ⏸️ **Pause live TV** | Pause a channel for up to 30 minutes and go on where you were. |
 | 🔲 **Multistream** | Watch several channels at once, side by side, even from different playlists. |
 | 🎬 **Movies and series** | Posters, details, the cast with a page for every actor, resume where you left off, and automatic next episode. |
 | 🔁 **Keeps playing** | Channels, movies and episodes reconnect by themselves after a dropout, and live TV waits out a lost network. |
@@ -105,8 +107,17 @@ Then click **Test connection**, then **Save & load**. Go to the **Live TV** page
 - **Full screen** with channel name, current programme, what's on next, clock and volume.
 - **Fast channel changing**: arrow keys, a channel list over the picture (**Enter**), or type the channel number.
 - **Theater mode** (**T**): the picture fills the app's window without going full screen.
+- **Pause live TV** for up to 30 minutes and go on where you were, or click **Go live**. The pause is saved on your disk (about 2 GB for 30 minutes of HD) and removed afterwards. Channels that come as HLS (`.m3u8`) can only be paused briefly.
 - **Mini-player**: live TV keeps playing in a small window while you browse. Move and resize it, or choose audio only, lower volume or mute instead.
 - Starts the **last channel you watched** (optional).
+
+### 🏒 Sports
+
+- **The games of the leagues and teams you follow**, with live scores, results and what is coming up: hockey, football, basketball, baseball, soccer, racing, fighting, tennis, golf and more.
+- **Where to watch**: each game says which of your channels has it, the best picture first. One click opens it.
+- **A calendar** shows who your teams play each day of the month.
+- **Hide scores**, for games you still want to watch.
+- Scores come from ESPN's public scoreboards. They are not an official service, so they can change or stop.
 
 ### 🔲 Multistream
 
@@ -232,7 +243,7 @@ Proxy TV keeps itself up to date:
 - **Everything stays on your PC.** Playlists, favourites, watch progress and settings are stored only in your Windows user profile (`%AppData%\IptvPlayer`).
 - **Passwords, playlist links and keys are encrypted** for your Windows account, so they can only be read by you on that PC.
 - **Automatic backups** of your settings (once a day and at every update). If the app ever starts without your playlists while a backup has them, it offers to put them back.
-- The app connects only to **your own provider** (and to this repository to check for updates). With your own TMDB key, it also asks The Movie Database about the movie or show you open. It has no accounts, no tracking and no advertising.
+- The app connects only to **your own provider** (and to this repository to check for updates). With your own TMDB key, it also asks The Movie Database about the movie or show you open. The Sports page asks ESPN for scores, and only tells it which leagues, teams and days to show. It has no accounts, no tracking and no advertising.
 - Logs never contain your login details or playlist links.
 
 ---
@@ -291,7 +302,6 @@ This removes the app and its shortcuts. Your playlists and settings are delibera
 
 These are **not in the app yet**:
 
-- A sports page
 - Profiles, so that everyone at home has their own favourites
 - A pop-out picture-in-picture window that stays on top
 - A phone version. The **[Android TV version](https://github.com/Proxy222/iptv-player-android-releases)** is available as an early test, with a TV guide, Multistream, search, movies and shows.
