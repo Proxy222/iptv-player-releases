@@ -18,7 +18,7 @@ Live TV, movies and series from your own playlist, in one fast, easy-to-use app.
 <a href="https://github.com/Proxy222/iptv-player-android-releases">Android TV version (early test)</a>
 </p>
 
-![TV guide with live preview](screenshots/tv-guide.jpg)
+![Home, with what you were watching](screenshots/home.jpg)
 
 > [!NOTE]
 > **Proxy TV used to be called IPTV Player.** It is the same app: updating keeps your playlists, favourites and settings.
@@ -91,6 +91,10 @@ Then click **Test connection**, then **Save & load**. Go to the **Live TV** page
 
 ### 📺 Live TV
 
+![Live TV: the channel list over the picture](screenshots/live.jpg)
+
+![The channels in the guide](screenshots/guide.jpg)
+
 ![Full-screen live TV](screenshots/fullscreen-live.jpg)
 
 - **The picture fills the window**, with the channel list, the groups and the programme over it. Type to find a channel.
@@ -107,6 +111,7 @@ Then click **Test connection**, then **Save & load**. Go to the **Live TV** page
 ### 🔲 Multistream
 
 ![Multistream: a main tile and three others](screenshots/multistream.jpg)
+<sub>This picture still shows the menu of version 1.3, on the left.</sub>
 
 - Play channels side by side in **tiles**, each from **any of your playlists**.
 - **One big tile with the others beside it** (drag the gap to resize), or an **equal grid**.
@@ -123,6 +128,12 @@ Then click **Test connection**, then **Save & load**. Go to the **Live TV** page
 </table>
 
 ### 🎬 Movies and series
+
+![Movies](screenshots/movies.jpg)
+
+![A movie with its cast](screenshots/cast.jpg)
+
+![The page of an actor, with made-up people](screenshots/actor.jpg)
 
 ![Movie player](screenshots/player-vod.jpg)
 
@@ -168,6 +179,7 @@ Every error has a code, a **Retry** button, **Next channel** for live TV, and **
 ### 🎨 Themes
 
 ![The nine themes](screenshots/themes.jpg)
+<sub>This picture still shows the menu of version 1.3, on the left.</sub>
 
 - **Nine themes:** Midnight (the look it always had), True black, Grape, Neon, Stadium, Daylight, and three with gradients: Nebula, Sunset and Aurora.
 - **Highlight colour:** keep the theme's own, or choose any colour.
@@ -279,6 +291,8 @@ This removes the app and its shortcuts. Your playlists and settings are delibera
 
 These are **not in the app yet**:
 
+- A sports page
+- Profiles, so that everyone at home has their own favourites
 - A pop-out picture-in-picture window that stays on top
 - A phone version. The **[Android TV version](https://github.com/Proxy222/iptv-player-android-releases)** is available as an early test, with a TV guide, Multistream, search, movies and shows.
 
@@ -303,4 +317,4 @@ Cast photos and actor pages come from [The Movie Database](https://www.themovied
 
 <sub>This repository contains only the installer and update packages for Proxy TV. Release notes for every version are on the <a href="https://github.com/Proxy222/iptv-player-releases/releases">Releases</a> page.</sub>
 
-<sub>The pictures use a test playlist. Film images: Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, <a href="https://studio.blender.org/films/">studio.blender.org</a>, CC BY 3.0.</sub>
+<sub>The pictures use made-up channels and people. Film images: Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, <a href="https://studio.blender.org/films/">studio.blender.org</a>, CC BY 3.0.</sub>
