@@ -95,9 +95,11 @@ Then click **Test connection**, then **Save & load**. Go to the **Live TV** page
 
 ![Live TV: the channel list over the picture](screenshots/live.jpg)
 
-![The channels in the guide](screenshots/guide.jpg)
+![The guide, with the live picture beside it](screenshots/guide.jpg)
 
 ![Full-screen live TV](screenshots/fullscreen-live.jpg)
+
+![Live TV paused, 12 minutes behind, with the button to go live](screenshots/paused.jpg)
 
 - **The picture fills the window**, with the channel list, the groups and the programme over it. Type to find a channel.
 - **TV guide** on a page of its own, with a time ruler and a "now" line, programme details, and a live preview you can resize. It loads by itself from your playlist or provider, copes with very large guides, and refreshes every few hours while the app is open.
@@ -113,6 +115,10 @@ Then click **Test connection**, then **Save & load**. Go to the **Live TV** page
 
 ### 🏒 Sports
 
+![Sports: the games with their scores, and the channel they are on](screenshots/sports.jpg)
+
+![The page of a game: the score, and which of your channels has it](screenshots/sports-game.jpg)
+
 - **The games of the leagues and teams you follow**, with live scores, results and what is coming up: hockey, football, basketball, baseball, soccer, racing, fighting, tennis, golf and more.
 - **Where to watch**: each game says which of your channels has it, the best picture first. One click opens it.
 - **A calendar** shows who your teams play each day of the month.
@@ -122,7 +128,6 @@ Then click **Test connection**, then **Save & load**. Go to the **Live TV** page
 ### 🔲 Multistream
 
 ![Multistream: a main tile and three others](screenshots/multistream.jpg)
-<sub>This picture still shows the menu of version 1.3, on the left.</sub>
 
 - Play channels side by side in **tiles**, each from **any of your playlists**.
 - **One big tile with the others beside it** (drag the gap to resize), or an **equal grid**.
@@ -190,7 +195,6 @@ Every error has a code, a **Retry** button, **Next channel** for live TV, and **
 ### 🎨 Themes
 
 ![The nine themes](screenshots/themes.jpg)
-<sub>This picture still shows the menu of version 1.3, on the left.</sub>
 
 - **Nine themes:** Midnight (the look it always had), True black, Grape, Neon, Stadium, Daylight, and three with gradients: Nebula, Sunset and Aurora.
 - **Highlight colour:** keep the theme's own, or choose any colour.
@@ -327,4 +331,4 @@ Cast photos and actor pages come from [The Movie Database](https://www.themovied
 
 <sub>This repository contains only the installer and update packages for Proxy TV. Release notes for every version are on the <a href="https://github.com/Proxy222/iptv-player-releases/releases">Releases</a> page.</sub>
 
-<sub>The pictures use made-up channels and people. Film images: Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, <a href="https://studio.blender.org/films/">studio.blender.org</a>, CC BY 3.0.</sub>
+<sub>The pictures use made-up channels, people and teams. Film images: Big Buck Bunny, Sintel and Tears of Steel, © Blender Foundation, <a href="https://studio.blender.org/films/">studio.blender.org</a>, CC BY 3.0.</sub>
